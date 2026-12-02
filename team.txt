@@ -1,5 +1,5 @@
 project: oss-hw2-1069
 owner: 박준성
-status: main-박준성
+status: merged-1069 by 박준성
 
 
