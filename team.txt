@@ -1,5 +1,5 @@
 project: oss-hw2-1069
 owner: 박준성
-status: draft
+status: main-박준성
 
 
